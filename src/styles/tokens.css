@@ -1,0 +1,48 @@
+:root {
+  /* Brand */
+  --color-ink-deep: #080808;
+  --color-ink: #0d0d0d;
+  --color-text-secondary: #565656;
+  --color-brand-yellow: #ffd041;
+  --color-brand-red: #ee1411;
+  --color-white: #ffffff;
+
+  /* Derived */
+  --color-brand-yellow-hover: #e8bb30;
+  --color-danger: #c8100d;
+  --color-ink-800: #191919;
+  --color-ink-700: #292929;
+  --color-canvas: #f6f6f3;
+  --color-surface-subtle: #f0f0ec;
+  --color-border-soft: #e5e5df;
+  --color-border-strong: #cacac3;
+  --color-text-muted: #85857f;
+  --color-success: #1f7a4d;
+  --color-success-soft: #e7f6ee;
+  --color-info: #2458c6;
+  --color-info-soft: #eaf1ff;
+  --color-warning: #9a6800;
+  --color-warning-soft: #fff5cf;
+  --color-danger-soft: #fdebea;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  /* Spacing scale (reference) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Layout */
+  --sidebar-width: 248px;
+  --topbar-height: 64px;
+  --content-max: 1440px;
+  --mechanic-max: 480px;
+  --client-max: 720px;
+}
